@@ -1,8 +1,8 @@
 {
- "versao": "4.0",
+ "versao": "4.1",
  "casca": 2,
  "pagina": "https://github.com/andrepaparoach-coder/fronteira-testes",
- "novidades": "Tocha com fogo de verdade, golpes rápidos e o rastro da rolada na lama e na neve.",
+ "novidades": "Soco de verdade com a mão vazia; com a tocha na mão, golpe de arma.",
  "pacotes": [
   {
    "nome": "base_4_0",
@@ -1302,6 +1302,26 @@
      "cru": 834872,
      "bytes": 773800,
      "sha256": "274d3fa383385b6bfecc658d6a8977869954ad057b585bf1563c076b135f7f67"
+    }
+   ]
+  },
+  {
+   "nome": "mudou_4_1",
+   "sha256": "5df2f4fe58958ed22ac1ed8b7964d96f0d834542703249531421166d0c797ef8",
+   "partes": [
+    {
+     "arquivo": "mudou_4_1/000.gz",
+     "lugar": 0,
+     "cru": 1048576,
+     "bytes": 1039433,
+     "sha256": "22184c4a904599aa5ee492549160f5090101488ab27af6664e9d9d73af2b718c"
+    },
+    {
+     "arquivo": "mudou_4_1/001.gz",
+     "lugar": 1048576,
+     "cru": 1007712,
+     "bytes": 989056,
+     "sha256": "146b90ac4c604486444a2b702e85707302fc14196d7638c8c942787965ca9ab2"
     }
    ]
   }
