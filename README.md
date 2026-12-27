@@ -2,7 +2,7 @@
 
 Jogo de sobrevivência e exploração em fantasia sombria medieval, para um jogador. Em português.
 
-## 📱 [Baixar para celular Android](https://github.com/andrepaparoach-coder/fronteira-testes/raw/main/Fronteira.apk) (30 MB)
+## 📱 [Baixar para celular Android](https://github.com/andrepaparoach-coder/fronteira-testes/raw/main/Fronteira.apk) (32 MB)
 
 1. Baixe pelo celular e abra o arquivo. Se o celular pedir, permita instalar aplicativos dessa origem.
 2. Abra o jogo com internet. Na primeira vez ele baixa o resto (cerca de 130 MB). Se a internet cair, continua de onde parou.
