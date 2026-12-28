@@ -1,8 +1,8 @@
 {
- "versao": "4.9",
+ "versao": "4.10",
  "casca": 2,
  "pagina": "https://github.com/andrepaparoach-coder/fronteira-testes",
- "novidades": "Encher o cantil, pegar pedra e pegar madeira",
+ "novidades": "Fogueira (montar, acender e assar carne), madeira firme nos braços e editor ao vivo nas opções",
  "pacotes": [
   {
    "nome": "base_4_0",
@@ -1306,113 +1306,113 @@
    ]
   },
   {
-   "nome": "mudou_4_9",
-   "sha256": "ac1ebbe11f0190a4cdee0a16cd1e0cdf38f508fbb6defc7c21f2bbb3eae584af",
+   "nome": "mudou_4_10",
+   "sha256": "864f73cd2dc44a82792825416c158d9a5a78ce76648c727d74b92eccdfee1d4e",
    "partes": [
     {
-     "arquivo": "mudou_4_9/000.gz",
+     "arquivo": "mudou_4_10/000.gz",
      "lugar": 0,
      "cru": 1048576,
-     "bytes": 756417,
-     "sha256": "b543440667c77ce50fae76a39845f18ecbcf068cda494e6003d925567adfa60f"
+     "bytes": 756157,
+     "sha256": "8d370fd56b4021aa5d22be57ad75837e8ca1b00a33e4f598d84d0477a1e3a7b8"
     },
     {
-     "arquivo": "mudou_4_9/001.gz",
+     "arquivo": "mudou_4_10/001.gz",
      "lugar": 1048576,
      "cru": 1048576,
-     "bytes": 782770,
-     "sha256": "1f7ee5e4e3d2f5022af56e5f2d2a4a2366314c9d7c5c7510b6e4b413a040a89e"
+     "bytes": 781529,
+     "sha256": "1c123d88326ab23781be6aa9c76697cc9daac3e3d8a5e286eed1f15ea791cd30"
     },
     {
-     "arquivo": "mudou_4_9/002.gz",
+     "arquivo": "mudou_4_10/002.gz",
      "lugar": 2097152,
      "cru": 1048576,
-     "bytes": 950145,
-     "sha256": "80977ff39938c01cc43f22505bd30e1a8363e7ea688aa1d87baaf5aee0e04a9f"
+     "bytes": 950306,
+     "sha256": "8a3f665f40a6f75b9c0a53df352cbf4e595cf977a647ddb0500794cb3c1aeadc"
     },
     {
-     "arquivo": "mudou_4_9/003.gz",
+     "arquivo": "mudou_4_10/003.gz",
      "lugar": 3145728,
      "cru": 1048576,
-     "bytes": 964547,
-     "sha256": "dff01857971ef3068ecb7e0220c8c780ec92c988c084b001363b8371d0af706a"
+     "bytes": 964459,
+     "sha256": "6cb0dfb1f95e7718f219c885a0249fe1e72406d86f881929302a98bf4b904d16"
     },
     {
-     "arquivo": "mudou_4_9/004.gz",
+     "arquivo": "mudou_4_10/004.gz",
      "lugar": 4194304,
      "cru": 1048576,
-     "bytes": 547444,
-     "sha256": "60ead185e24566ba5b552dbb86e5fbd666ed5b3fb73997d7a74e6c3763676597"
+     "bytes": 548384,
+     "sha256": "a66ba5746a5c243b6d80c314b3a6d7da5996bae34ee77976f7c2d11b39084ea3"
     },
     {
-     "arquivo": "mudou_4_9/005.gz",
+     "arquivo": "mudou_4_10/005.gz",
      "lugar": 5242880,
      "cru": 1048576,
-     "bytes": 375722,
-     "sha256": "8a9f645d37e214b065a38fe16a60506af90c7c1b721f91156686d9a1f6c19b40"
+     "bytes": 374753,
+     "sha256": "b45183b73f99531965454d52ecb6e327a22b1e3b4fa084f3bfb3041cfabfcf33"
     },
     {
-     "arquivo": "mudou_4_9/006.gz",
+     "arquivo": "mudou_4_10/006.gz",
      "lugar": 6291456,
      "cru": 1048576,
-     "bytes": 1037879,
-     "sha256": "41014cd2c1905f5ee4c5ff2925f2b4022d44512c2b69cdf37909096104fd327b"
+     "bytes": 1037874,
+     "sha256": "97fa7ec6f354ac25b3b53632e00a6a025780667f7a3b407e38d7b69de244bd6f"
     },
     {
-     "arquivo": "mudou_4_9/007.gz",
+     "arquivo": "mudou_4_10/007.gz",
      "lugar": 7340032,
      "cru": 1048576,
-     "bytes": 926828,
-     "sha256": "4b4633bf5f9a8a2731eb0d07fc651370062512179ac5bca072003081fb5d266c"
+     "bytes": 926718,
+     "sha256": "bc8ab37fdec19bf645b06e6cef22bc3ae2788536d7c6149e99df01bf1ff34362"
     },
     {
-     "arquivo": "mudou_4_9/008.gz",
+     "arquivo": "mudou_4_10/008.gz",
      "lugar": 8388608,
      "cru": 1048576,
-     "bytes": 963515,
-     "sha256": "cd221b000924536e45f47b5ef1f51bbf02a0b1a6fe919eecbbe23f272c773567"
+     "bytes": 962292,
+     "sha256": "f87211ae6d9e362e57e631e5c1ea0ac7e5bfb1d1f9f38ae7a298125032f33b7a"
     },
     {
-     "arquivo": "mudou_4_9/009.gz",
+     "arquivo": "mudou_4_10/009.gz",
      "lugar": 9437184,
      "cru": 1048576,
-     "bytes": 969244,
-     "sha256": "bf919790389bac7da493ba9a454b484633564aff8d32b3f408c67cdd9c1f0971"
+     "bytes": 969784,
+     "sha256": "e2046a4231a91c72e24b45d43dbbf6afcd4cc63548bc77098a97981f1f875922"
     },
     {
-     "arquivo": "mudou_4_9/010.gz",
+     "arquivo": "mudou_4_10/010.gz",
      "lugar": 10485760,
      "cru": 1048576,
-     "bytes": 953232,
-     "sha256": "b2f1c523110affcf0a28460d49d54ea0ae755484af29d98eae6d16c6ca18ea79"
+     "bytes": 954136,
+     "sha256": "dea1cd93841bb4a6759d92bad8d34f11559c03562dc3ca0c0459dd3a8f6751bb"
     },
     {
-     "arquivo": "mudou_4_9/011.gz",
+     "arquivo": "mudou_4_10/011.gz",
      "lugar": 11534336,
      "cru": 1048576,
-     "bytes": 606303,
-     "sha256": "03b3afed57a531f33e1ffc19542654f3277f2b844417ded0696cbf4699fc877a"
+     "bytes": 644578,
+     "sha256": "ec86df2cfc47d2f80e261f324f2d2bce062b1be3e8f010bc59addf80e04fafd6"
     },
     {
-     "arquivo": "mudou_4_9/012.gz",
+     "arquivo": "mudou_4_10/012.gz",
      "lugar": 12582912,
      "cru": 1048576,
-     "bytes": 341259,
-     "sha256": "238fad01784881f233d3927784d3e21691302b4ff08187f43f23d10d1570b688"
+     "bytes": 340995,
+     "sha256": "e1c04a631a349f9fd6d0b7b884244c08e9ad94ec9090d5f5c2cbfa181640f3ca"
     },
     {
-     "arquivo": "mudou_4_9/013.gz",
+     "arquivo": "mudou_4_10/013.gz",
      "lugar": 13631488,
      "cru": 1048576,
-     "bytes": 652927,
-     "sha256": "5a13dceaf49f5ac5b558a6e3fd1b10633b4d3aacf6dd309716933f96517c95fe"
+     "bytes": 608718,
+     "sha256": "b6eef401559e1114bf996f26e6d9498fe44687dd4dca777ac20c6c8972c74647"
     },
     {
-     "arquivo": "mudou_4_9/014.gz",
+     "arquivo": "mudou_4_10/014.gz",
      "lugar": 14680064,
-     "cru": 505072,
-     "bytes": 475582,
-     "sha256": "e67d2a47d6e92e558afda19abdc7824a474589592a1dc474a724d29cb3ac5260"
+     "cru": 605100,
+     "bytes": 574216,
+     "sha256": "4fa937c1ebc73bd5887bbccba15c024745e9a5956eeacfcff16ee7ff5f9861e7"
     }
    ]
   }
